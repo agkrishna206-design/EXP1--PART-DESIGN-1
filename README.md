@@ -33,7 +33,8 @@ RESULT:
   The given component was completed.
 
 IMAGE:
-    ![Uploading WhatsApp Image 2026-12-19 at 12.51.47 PM.jpeg…]()
+<img width="1600" height="838" alt="WhatsApp Image 2026-12-19 at 12 51 47 PM" src="https://github.com/user-attachments/assets/3793b1e0-a00c-432e-b738-1a05bda2d022" />
+
 
 FILE: https://drive.google.com/file/d/1TEJZw8x8pTYJEB-KkvNlcnIle3Y5iHKY/view?usp=drivesdk
    
